@@ -1,0 +1,7 @@
+model,log_loss,roc_auc,lift_at_20
+Baseline,0.5983,0.5,1.0
+Complaint lookup,0.3895,0.8711,2.6389
+Logistic regression,0.3772,0.8797,2.7044
+Decision tree,0.4006,0.8626,2.6331
+Random forest,0.3626,0.8916,2.7788
+XGBoost,0.3533,0.8967,2.7958

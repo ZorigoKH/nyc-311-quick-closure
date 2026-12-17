@@ -1,0 +1,3 @@
+period,heat_share,auc_all,auc_without_heat,auc_heat_only
+Validation sample,0.1099,0.8967,0.9141,0.6787
+Test,0.3155,0.8375,0.9056,0.5974
